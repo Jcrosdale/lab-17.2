@@ -1,4 +1,5 @@
 {
+"type": "module",
 "scripts": {
     "start": "node server.js",
     "frontend-build": "cd ../client && npm install && npm run build",
@@ -6,4 +7,5 @@
     "build": "npm run frontend-build && npm run backend-build",
     "dev": "nodemon server.js"
 }
+
 }
